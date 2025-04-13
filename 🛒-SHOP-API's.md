@@ -40,227 +40,7 @@ Request Url: `https://www.bitrefill.com/api/product/{product id}`
 
 Example Responses:
 <br>🟢 **200 Response**
-<br>`{
-  "_id": "instacart-usa",
-  "slug": "instacart-usa",
-  "name": "Instacart USA",
-  "baseName": "Instacart",
-  "noIndex": false,
-  "logoBackground": "#F9F1E4",
-  "logoForeground": "#003D29",
-  "isLogoSvgPreferred": true,
-  "logoVersion": 1722938285,
-  "logoImage": "2024_logos/instacart_logo",
-  "logoPreview": "data:image/logopreview",
-  "iconPreview": "data:image/logopreview",
-  "iconVersion": 1720620555,
-  "iconImage": "2024_icons/instacart_symbol",
-  "iconBackground": "#F9F1E4",
-  "iconForeground": "#003D29",
-  "iconNoMargin": true,
-  "isIconSvgPreferred": true,
-  "type": "ecommerce",
-  "categories": [
-    "ecommerce",
-    "groceries",
-    "food"
-  ],
-  "stats": {
-    "popularity": 3.45049504950495,
-    "packageSize": 136.86
-  },
-  "countryStat": {
-    "US": 2321.625,
-    "XX": 1048.31428571428
-  },
-  "countryCode": "US",
-  "countries": [
-    "US"
-  ],
-  "recipientType": "none",
-  "isPinBased": true,
-  "outOfStock": false,
-  "ratings": {
-    "reviewCount": 8,
-    "ratingValue": 5,
-    "ratingCount": 11,
-    "scoreDistribution": [0, 0, 0, 0, 11],
-    "reviews": [
-      {
-        "id": "673d6ce386a944c70f3be752",
-        "content": "10% off, took under 5 minutes, worked on Instacart immediately!\r\n\r\nWhat’s not to love?",
-        "score": 5,
-        "scoreMax": 5,
-        "authorName": "Excellent Value",
-        "createdTime": "2024-08-01T21:52:20.000Z",
-        "source": "testfreaks",
-        "author": "Excellent Value",
-        "extract": "10% off, took under 5 minutes, worked on Instacart immediately!\r\n\r\nWhat’s not to love?",
-        "score_max": 5,
-        "date": "2024-08-01",
-        "feedback_url": "https://reviews.testfreaks.com/reviews/54b1eb55b47f873e/feedback"
-      },
-      {
-        "id": "673d6df786a944c70f3c0a39",
-        "content": "First time I try this service.\r\nI got the gift card right after the confirmation of my payment in ETH.\r\n\r\nThank you.",
-        "score": 5,
-        "scoreMax": 5,
-        "authorName": "Yuyos",
-        "createdTime": "2021-08-06T01:04:06.000Z",
-        "source": "testfreaks",
-        "author": "Yuyos",
-        "extract": "First time I try this service.\r\nI got the gift card right after the confirmation of my payment in ETH.\r\n\r\nThank you.",
-        "score_max": 5,
-        "date": "2021-08-06",
-        "feedback_url": "https://reviews.testfreaks.com/reviews/a18ef68d983ed0dd/feedback"
-      }
-    ]
-  },
-  "packages": [
-    {
-      "display": null,
-      "value": "25",
-      "eurValue": 22.010925,
-      "amount": 25,
-      "eurPrice": 22.07,
-      "usdPrice": 25.07,
-      "prices": {
-        "EUR": 2207,
-        "GBP": 1916.1514827296,
-        "LTC": 31579548.3987787
-      }
-    },
-    {
-      "display": null,
-      "value": "50",
-      "eurValue": 44.02185,
-      "amount": null,
-      "eurPrice": 44.24,
-      "usdPrice": 50.25,
-      "prices": {
-        "EUR": 4424,
-        "GBP": 3840.98511988933,
-        "LTC": 63302184.9189836,
-        "ETH": 31251.2891863193,
-      }
-    }
-    }
-  ],
-  "isRanged": true,
-  "range": {
-    "min": 25,
-    "max": 250,
-    "step": 0.01,
-    "customerEurPriceRate": 0.880437,
-    "customerUsdPriceRate": 1,
-    "eurValueRate": 1,
-    "purchaseFeeEur": 0.22010925,
-    "purchaseFeeUsd": 0.25,
-    "rates": {
-      "EUR": 88.0437,
-      "GBP": 76.4409,
-      "LTC": 1259800.76364184
-    },
-    "fees": {
-      "EUR": 22.010925,
-      "GBP": 19.110225,
-      "LTC": 314950.190910461
-    }
-  },
-  "currency": "USD",
-  "terms": "Terms of the Product",
-  "termsLink": "https://www.instacart.com/",
-  "languages": {
-    "en": true,
-    "ru": false,
-    "fr": true,
-    "es": true
-  },
-  "descriptions": {
-    "en": "Description IN EU",
-    "fr": "Description in FR",
-    "ru": "Description in RUS."
-  },
-  "subtitles": {
-    "en": "Subtitles in EU",
-    "es": "Subtitles in ES"
-  },
-  "instructions": {
-    "en": "Intructions in EN",
-    "es": "Intructions in ES"
-  },
-  "redemptionMethods": [],
-  "relatedX": [
-    {
-      "_id": "doordash-usa",
-      "logoImage": "2024_logos/doordash-svg",
-      "name": "DoorDash USA",
-      "slug": "doordash-usa",
-      "logoBackground": "#F44322",
-      "logoPreview": "logopreview",
-      "iconPreview": "iconpreview",
-      "cashbackDisabled": true,
-      "discountBackground": "#002b28",
-      "logoVersion": 1724690236,
-      "countries": [
-        "US"
-      ],
-      "type": "food",
-      "countryCode": "US",
-      "categories": [
-        "food",
-        "restaurants",
-        "food-delivery"
-      ],
-      "isRanged": true,
-      "range": {
-        "min": 15,
-        "max": 200,
-        "step": 0.01,
-        "customerEurPriceRate": 0.880437,
-        "customerUsdPriceRate": 1,
-        "eurValueRate": 1,
-        "purchaseFeeEur": 0.22010925,
-        "purchaseFeeUsd": 0.25
-      },
-      "currency": "USD",
-      "_ratingValue": 4.9,
-      "_reviewCount": 20,
-      "_priceRange": "$15 - $200",
-      "_expandedCC": {
-        "US": 1
-      },
-      "_sortOrderCC": {
-        "US": 0.672793470606053,
-        "XX": 0.309593198209266,
-        "CA": 0.0322499006055897
-      }
-  ],
-  "keywords": [
-    "order from target",
-    "order from costco"
-  ],
-  "cashbackDisabled": true,
-  "discountBackground": "#2BA556",
-  "brand": {
-    "name": "Instacart",
-    "slug": "instacart",
-    "products": {
-      "CA": {
-        "instacart-ca": "Instacart Canada"
-      },
-      "US": {
-        "instacart-usa": "Instacart USA"
-      }
-    }
-  },
-  "_ratingValue": 5,
-  "_reviewCount": 8,
-  "_priceRange": "$25 - $250",
-  "_expandedCC": {
-    "US": 1
-  }
-}`
+<br>`{ "_id": "instacart-usa", "slug": "instacart-usa", "name": "Instacart USA", "baseName": "Instacart", "noIndex": false, "logoBackground": "#F9F1E4", "logoForeground": "#003D29", "isLogoSvgPreferred": true, "logoVersion": 1722938285, "logoImage": "2024_logos/instacart_logo", "logoPreview": "data:image/logopreview", "iconPreview": "data:image/logopreview", "iconVersion": 1720620555, "iconImage": "2024_icons/instacart_symbol", "iconBackground": "#F9F1E4", "iconForeground": "#003D29", "iconNoMargin": true, "isIconSvgPreferred": true, "type": "ecommerce", "categories": [ "ecommerce", "groceries", "food" ], "stats": { "popularity": 3.45049504950495, "packageSize": 136.86 }, "countryStat": { "US": 2321.625, "XX": 1048.31428571428 }, "countryCode": "US", "countries": [ "US" ], "recipientType": "none", "isPinBased": true, "outOfStock": false, "ratings": { "reviewCount": 8, "ratingValue": 5, "ratingCount": 11, "scoreDistribution": [0, 0, 0, 0, 11], "reviews": [ { "id": "673d6ce386a944c70f3be752", "content": "10% off, took under 5 minutes, worked on Instacart immediately!\r\n\r\nWhat’s not to love?", "score": 5, "scoreMax": 5, "authorName": "Excellent Value", "createdTime": "2024-08-01T21:52:20.000Z", "source": "testfreaks", "author": "Excellent Value", "extract": "10% off, took under 5 minutes, worked on Instacart immediately!\r\n\r\nWhat’s not to love?", "score_max": 5, "date": "2024-08-01", "feedback_url": "https://reviews.testfreaks.com/reviews/54b1eb55b47f873e/feedback" }, { "id": "673d6df786a944c70f3c0a39", "content": "First time I try this service.\r\nI got the gift card right after the confirmation of my payment in ETH.\r\n\r\nThank you.", "score": 5, "scoreMax": 5, "authorName": "Yuyos", "createdTime": "2021-08-06T01:04:06.000Z", "source": "testfreaks", "author": "Yuyos", "extract": "First time I try this service.\r\nI got the gift card right after the confirmation of my payment in ETH.\r\n\r\nThank you.", "score_max": 5, "date": "2021-08-06", "feedback_url": "https://reviews.testfreaks.com/reviews/a18ef68d983ed0dd/feedback" } ] }, "packages": [ { "display": null, "value": "25", "eurValue": 22.010925, "amount": 25, "eurPrice": 22.07, "usdPrice": 25.07, "prices": { "EUR": 2207, "GBP": 1916.1514827296, "LTC": 31579548.3987787 } }, { "display": null, "value": "50", "eurValue": 44.02185, "amount": null, "eurPrice": 44.24, "usdPrice": 50.25, "prices": { "EUR": 4424, "GBP": 3840.98511988933, "LTC": 63302184.9189836, "ETH": 31251.2891863193, } } } ], "isRanged": true, "range": { "min": 25, "max": 250, "step": 0.01, "customerEurPriceRate": 0.880437, "customerUsdPriceRate": 1, "eurValueRate": 1, "purchaseFeeEur": 0.22010925, "purchaseFeeUsd": 0.25, "rates": { "EUR": 88.0437, "GBP": 76.4409, "LTC": 1259800.76364184 }, "fees": { "EUR": 22.010925, "GBP": 19.110225, "LTC": 314950.190910461 } }, "currency": "USD", "terms": "Terms of the Product", "termsLink": "https://www.instacart.com/", "languages": { "en": true, "ru": false, "fr": true, "es": true }, "descriptions": { "en": "Description IN EU", "fr": "Description in FR", "ru": "Description in RUS." }, "subtitles": { "en": "Subtitles in EU", "es": "Subtitles in ES" }, "instructions": { "en": "Intructions in EN", "es": "Intructions in ES" }, "redemptionMethods": [], "relatedX": [ { "_id": "doordash-usa", "logoImage": "2024_logos/doordash-svg", "name": "DoorDash USA", "slug": "doordash-usa", "logoBackground": "#F44322", "logoPreview": "logopreview", "iconPreview": "iconpreview", "cashbackDisabled": true, "discountBackground": "#002b28", "logoVersion": 1724690236, "countries": [ "US" ], "type": "food", "countryCode": "US", "categories": [ "food", "restaurants", "food-delivery" ], "isRanged": true, "range": { "min": 15, "max": 200, "step": 0.01, "customerEurPriceRate": 0.880437, "customerUsdPriceRate": 1, "eurValueRate": 1, "purchaseFeeEur": 0.22010925, "purchaseFeeUsd": 0.25 }, "currency": "USD", "_ratingValue": 4.9, "_reviewCount": 20, "_priceRange": "$15 - $200", "_expandedCC": { "US": 1 }, "_sortOrderCC": { "US": 0.672793470606053, "XX": 0.309593198209266, "CA": 0.0322499006055897 } ], "keywords": [ "order from target", "order from costco" ], "cashbackDisabled": true, "discountBackground": "#2BA556", "brand": { "name": "Instacart", "slug": "instacart", "products": { "CA": { "instacart-ca": "Instacart Canada" }, "US": { "instacart-usa": "Instacart USA" } } }, "_ratingValue": 5, "_reviewCount": 8, "_priceRange": "$25 - $250", "_expandedCC": { "US": 1 } }`
 
 <br>🟡 **200 Response | No product found for the provided query**
 <br> `{"status":"not_found","message":"Operator not found"}`
@@ -268,3 +48,17 @@ Example Responses:
 🔎**Useful Data**: `popularity` - the product popularity, `reviews` - all of the product's reviews with links to testfreaks.com, `packages` - all of the possible denominations for the product, `descriptions`/`subtitles`/`instructions` - text's for describing the product in many languages, `relatedX` - related products to the product
 <br><br><br>
 
+## **💱 <u>(POST)</u> Cart API <sup>1.5</sup>** 
+> This API endpoint allows you to add product/s into the cart.
+
+Request Url: `https://www.bitrefill.com/api/accounts/cart?currency={currency}&localFiatCurrency={currency}`
+<br>Request Method: `POST`
+<br>Customizable Parameters: `{currency}` - currency with which you will buy the product
+
+Example Responses:
+<br>🟢 **200 Response**
+<br>`{ "cart_id": "5dd42df4-10a1-48f0-a324-2ce5193b4c4b", "cart_items": [ { "id": "67fbc51a160ade9050bd2bb1", "operator": { "_id": "instacart-usa", "slug": "instacart-usa", "name": "Instacart USA", "countryCode": "US", "type": "ecommerce", "isPinBased": true, "recipientType": "none", "descriptions": { "en": "Description IN EU", "fr": "Description IN FR", }, "instructions": { "en": "Subtitles in EU", "es": "Subtitles in ES" }, "categories": [ "ecommerce", "groceries", "food" ], "countries": [ "US" ], "isRanged": true, "currency": "USD", "terms": "Terms of the Product", "range": { "min": 25, "max": 250, "step": 0.01, "customerEurPriceRate": 0.880437, "customerUsdPriceRate": 0.9999999999999999, "eurValueRate": 1, "purchaseFeeEur": 0.22010925, "purchaseFeeUsd": 0.24999999999999997 }, "packages": [ { "display": null, "value": "25", "eurValue": 22.010925, "amount": 25, "eurPrice": 22.07, "usdPrice": 25.07 }, { "display": null, "value": "250", "eurValue": 220.10925, "amount": null, "eurPrice": 220.32, "usdPrice": 250.25 } ], "iconVersion": 1720620555, "logoVersion": 1722938285, "logoImage": "2024_logos/instacart_logo", "iconImage": "2024_icons/instacart_symbol", "subtitles": { "en": "Subtitles in EN", "es": "Subtitles in ES" }, "termsLink": "https://www.instacart.com/", "enabled_by_admin": true, "logoBackground": "#F9F1E4", "logoForeground": "#003D29", "iconNoMargin": true, "iconBackground": "#F9F1E4", "iconForeground": "#003D29", "keywords": [ "order from target", "food delivery" ], "redemptionMethods": [], "cloudinary": { "logo": { "bytes": 4629, "phash": null, "width": 150, "format": "svg", "height": 24, "version": 1722938285, "createdAt": "2024-08-06T09:58:05Z", "etag": "2a175bd0bb3b618208880a384c41c8" } }, "languages": { "en": true, "ru": false } }, "operator_slug": "instacart-usa", "value": "50", "count": 1, "isGift": false, "currency": "USD", "unitPriceInPaymentCurrency": 4403, "payment_methods_info": { "ethereum": { "price": 31898, "subtotal": 31898, "serviceFeeAmount": 0, "serviceFeeFinalAmount": 0, "paymentCostAmount": 0, "paymentCurrency": "ETH", "fxRates": [ { "from": "USD", "to": "ETH", "rate": 0.0006379327678919239 } ] }, "eth_base": { "price": 31898, "subtotal": 31898, "serviceFeeAmount": 0, "serviceFeeFinalAmount": 0, "paymentCostAmount": 0, "paymentCurrency": "ETH", "fxRates": [ { "from": "USD", "to": "ETH", "rate": 0.0006379327678919239 } ] } } } ], "coupon_info": null, "payment_methods": [ "checkout_card", "apple_pay", "solana" ], "balance_only": false, "payment_methods_info": { "ethereum": { "price": 31898, "subtotal": 31898, "serviceFeeAmount": 0, "serviceFeeFinalAmount": 0, "paymentCostAmount": 0, "paymentCurrency": "ETH", "fxRates": [ { "from": "USD", "to": "ETH", "rate": 0.0006379327678919239 } ] }, "eth_base": { "price": 31898, "subtotal": 31898, "serviceFeeAmount": 0, "serviceFeeFinalAmount": 0, "paymentCostAmount": 0, "paymentCurrency": "ETH", "fxRates": [ { "from": "USD", "to": "ETH", "rate": 0.0006379327678919239 } ] } } }`
+
+***
+🔎**Useful Data**: `cart_id` - useful for future work with your saved cart, `terms` - product terms, `keywords` - product keywords (also in <sup>1.4</sup>, `payment_methods_info` - crypto & fiat prices for the product, `payment_methods` - all possible payments for the selected product
+<br><br><br>
