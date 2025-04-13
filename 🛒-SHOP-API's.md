@@ -48,7 +48,7 @@ Example Responses:
 🔎**Useful Data**: `popularity` - the product popularity, `reviews` - all of the product's reviews with links to testfreaks.com, `packages` - all of the possible denominations for the product, `descriptions`/`subtitles`/`instructions` - text's for describing the product in many languages, `relatedX` - related products to the product
 <br><br><br>
 
-## **💱 <u>(POST)</u> Cart API <sup>1.5</sup>** 
+## **💱 <u>(POST)</u> Add to Cart API <sup>1.5</sup>** 
 > This API endpoint allows you to add product/s into the cart.
 
 Request Url: `https://www.bitrefill.com/api/accounts/cart?currency={currency}&localFiatCurrency={currency}`
