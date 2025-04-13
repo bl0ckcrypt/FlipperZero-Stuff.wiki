@@ -34,17 +34,237 @@ Example Responses:
 ## **💱 <u>(GET)</u> Product API <sup>1.4</sup>** 
 > This API endpoint allows you to fetch detailed information about product using it's _id/slug
 
-Request Url: `https://www.bitrefill.com/api/omni?q={query}&country={country}&hl=en&s=1&s_oos_last=1&limit={limit}&skip=0&src=browse&rec=1&prefcc=1&do_recommend=1`
+Request Url: `https://www.bitrefill.com/api/product/{product id}`
 <br>Request Method: `GET`
-<br>Customizable Parameters: `{query}` - your search query, `{country}` - 2 letter country code, `{limit}` - by default 30
+<br>Customizable Parameters: `{product id}` - product _id or slug
 
 Example Responses:
 <br>🟢 **200 Response**
-<br>`{"countries":[],"products":[{"_id":"instacart-usa","_noIos":false,"_priceRange":"$25 - $250","_ratingValue":5,"_reviewCount":8,"baseName":"Instacart","billCategories":[],"cashbackDisabled":true,"cashbackPercentage":0,"cashbackPercentageFinal":0,"categories":["ecommerce","groceries","food"],"countries":["US"],"countryCode":"US","currency":"USD","discountBackground":"#2BA556","discountForeground":"","discountPercentage":0,"iconBackground":"#F9F1E4","iconImage":"2024_icons/instacart_symbol","iconNoMargin":true,"iconPreview":"data:image/webp;base64,UklGRrIAAABXRUJQVlA4IKYAAAAwBQCdASoYABgAP1mixl0yK6ekqAgCQCsJbACdMzRCmBQ4ywYZGTNtHaKNrCVhzEIUMAD+0y2t2ET3fsIRktdQ+Q56La9CFmJliwSW5yyNoDpyZsK944s/D5u8Y3pgZGFZSpruZ2ykl5igiE8cKYx88bfGNGQWcC9eaUP7CKdvS4SBcrcLK8Y6HDqGL+9MFDR2Cubr04vyGpLrkaFqkRXyq3Nkw4AA","iconVersion":1720620555,"isIconSvgPreferred":true,"isLogoSvgPreferred":true,"isRanged":true,"label":"","logoBackground":"#F9F1E4","logoImage":"2024_logos/instacart_logo","logoNoMargin":false,"logoVersion":1722938285,"name":"Instacart USA","range":{"purchaseFeeEur":0.22010925,"purchaseFeeUsd":0.24999999999999997},"redemptionMethods":[],"slug":"instacart-usa","type":"giftcards","usageMethods":[],"usps":[],"snippet":"<mark>Instacart</mark>"}],"categories":{"giftcards":["all-gift-cards","apparel","automobiles","cruises","ecommerce","electronics","entertainment","experiences","flights","food","food-delivery","games","gifts","groceries","health-beauty","home","multi-brand","music","other","payment-cards","pets","pharmacy","restaurants","retail","streaming","top-products","travel","utility-bills","voip"],"refills":["refill","data","pin","bundles","dth"],"bills":["all-bills","auto-loans","banking","bill","catalog-sales","cemeteries-funerals","club-membership","commission-businesses","credit-card","education","financial-services","healthcare","hoa-rent","installment-payments","insurance","internet-cable-tv","mortgages-home-equity","mortgages-property-management","phone","press","sanitation","security-monitoring","taxes","water-electricity-gas"],"esims":["esim"],"crypto-utils":["bitcoin"]},"totalCount":4,"storefront":[],"services":[]}`
+<br>`{
+  "_id": "instacart-usa",
+  "slug": "instacart-usa",
+  "name": "Instacart USA",
+  "baseName": "Instacart",
+  "noIndex": false,
+  "logoBackground": "#F9F1E4",
+  "logoForeground": "#003D29",
+  "isLogoSvgPreferred": true,
+  "logoVersion": 1722938285,
+  "logoImage": "2024_logos/instacart_logo",
+  "logoPreview": "data:image/logopreview",
+  "iconPreview": "data:image/logopreview",
+  "iconVersion": 1720620555,
+  "iconImage": "2024_icons/instacart_symbol",
+  "iconBackground": "#F9F1E4",
+  "iconForeground": "#003D29",
+  "iconNoMargin": true,
+  "isIconSvgPreferred": true,
+  "type": "ecommerce",
+  "categories": [
+    "ecommerce",
+    "groceries",
+    "food"
+  ],
+  "stats": {
+    "popularity": 3.45049504950495,
+    "packageSize": 136.86
+  },
+  "countryStat": {
+    "US": 2321.625,
+    "XX": 1048.31428571428
+  },
+  "countryCode": "US",
+  "countries": [
+    "US"
+  ],
+  "recipientType": "none",
+  "isPinBased": true,
+  "outOfStock": false,
+  "ratings": {
+    "reviewCount": 8,
+    "ratingValue": 5,
+    "ratingCount": 11,
+    "scoreDistribution": [0, 0, 0, 0, 11],
+    "reviews": [
+      {
+        "id": "673d6ce386a944c70f3be752",
+        "content": "10% off, took under 5 minutes, worked on Instacart immediately!\r\n\r\nWhat’s not to love?",
+        "score": 5,
+        "scoreMax": 5,
+        "authorName": "Excellent Value",
+        "createdTime": "2024-08-01T21:52:20.000Z",
+        "source": "testfreaks",
+        "author": "Excellent Value",
+        "extract": "10% off, took under 5 minutes, worked on Instacart immediately!\r\n\r\nWhat’s not to love?",
+        "score_max": 5,
+        "date": "2024-08-01",
+        "feedback_url": "https://reviews.testfreaks.com/reviews/54b1eb55b47f873e/feedback"
+      },
+      {
+        "id": "673d6df786a944c70f3c0a39",
+        "content": "First time I try this service.\r\nI got the gift card right after the confirmation of my payment in ETH.\r\n\r\nThank you.",
+        "score": 5,
+        "scoreMax": 5,
+        "authorName": "Yuyos",
+        "createdTime": "2021-08-06T01:04:06.000Z",
+        "source": "testfreaks",
+        "author": "Yuyos",
+        "extract": "First time I try this service.\r\nI got the gift card right after the confirmation of my payment in ETH.\r\n\r\nThank you.",
+        "score_max": 5,
+        "date": "2021-08-06",
+        "feedback_url": "https://reviews.testfreaks.com/reviews/a18ef68d983ed0dd/feedback"
+      }
+    ]
+  },
+  "packages": [
+    {
+      "display": null,
+      "value": "25",
+      "eurValue": 22.010925,
+      "amount": 25,
+      "eurPrice": 22.07,
+      "usdPrice": 25.07,
+      "prices": {
+        "EUR": 2207,
+        "GBP": 1916.1514827296,
+        "LTC": 31579548.3987787
+      }
+    },
+    {
+      "display": null,
+      "value": "50",
+      "eurValue": 44.02185,
+      "amount": null,
+      "eurPrice": 44.24,
+      "usdPrice": 50.25,
+      "prices": {
+        "EUR": 4424,
+        "GBP": 3840.98511988933,
+        "LTC": 63302184.9189836,
+        "ETH": 31251.2891863193,
+      }
+    }
+    }
+  ],
+  "isRanged": true,
+  "range": {
+    "min": 25,
+    "max": 250,
+    "step": 0.01,
+    "customerEurPriceRate": 0.880437,
+    "customerUsdPriceRate": 1,
+    "eurValueRate": 1,
+    "purchaseFeeEur": 0.22010925,
+    "purchaseFeeUsd": 0.25,
+    "rates": {
+      "EUR": 88.0437,
+      "GBP": 76.4409,
+      "LTC": 1259800.76364184
+    },
+    "fees": {
+      "EUR": 22.010925,
+      "GBP": 19.110225,
+      "LTC": 314950.190910461
+    }
+  },
+  "currency": "USD",
+  "terms": "Terms of the Product",
+  "termsLink": "https://www.instacart.com/",
+  "languages": {
+    "en": true,
+    "ru": false,
+    "fr": true,
+    "es": true
+  },
+  "descriptions": {
+    "en": "Description IN EU",
+    "fr": "Description in FR",
+    "ru": "Description in RUS."
+  },
+  "subtitles": {
+    "en": "Subtitles in EU",
+    "es": "Subtitles in ES"
+  },
+  "instructions": {
+    "en": "Intructions in EN",
+    "es": "Intructions in ES"
+  },
+  "redemptionMethods": [],
+  "relatedX": [
+    {
+      "_id": "doordash-usa",
+      "logoImage": "2024_logos/doordash-svg",
+      "name": "DoorDash USA",
+      "slug": "doordash-usa",
+      "logoBackground": "#F44322",
+      "logoPreview": "logopreview",
+      "iconPreview": "iconpreview",
+      "cashbackDisabled": true,
+      "discountBackground": "#002b28",
+      "logoVersion": 1724690236,
+      "countries": [
+        "US"
+      ],
+      "type": "food",
+      "countryCode": "US",
+      "categories": [
+        "food",
+        "restaurants",
+        "food-delivery"
+      ],
+      "isRanged": true,
+      "range": {
+        "min": 15,
+        "max": 200,
+        "step": 0.01,
+        "customerEurPriceRate": 0.880437,
+        "customerUsdPriceRate": 1,
+        "eurValueRate": 1,
+        "purchaseFeeEur": 0.22010925,
+        "purchaseFeeUsd": 0.25
+      },
+      "currency": "USD",
+      "_ratingValue": 4.9,
+      "_reviewCount": 20,
+      "_priceRange": "$15 - $200",
+      "_expandedCC": {
+        "US": 1
+      },
+      "_sortOrderCC": {
+        "US": 0.672793470606053,
+        "XX": 0.309593198209266,
+        "CA": 0.0322499006055897
+      }
+  ],
+  "keywords": [
+    "order from target",
+    "order from costco"
+  ],
+  "cashbackDisabled": true,
+  "discountBackground": "#2BA556",
+  "brand": {
+    "name": "Instacart",
+    "slug": "instacart",
+    "products": {
+      "CA": {
+        "instacart-ca": "Instacart Canada"
+      },
+      "US": {
+        "instacart-usa": "Instacart USA"
+      }
+    }
+  },
+  "_ratingValue": 5,
+  "_reviewCount": 8,
+  "_priceRange": "$25 - $250",
+  "_expandedCC": {
+    "US": 1
+  }
+}`
 
 <br>🟡 **200 Response | No product found for the provided query**
-<br> `{"countries":[],"products":[],"categories":{"giftcards":["all-gift-cards","apparel","automobiles","cruises","ecommerce","electronics","entertainment","experiences","flights","food","food-delivery","games","gifts","groceries","health-beauty","home","multi-brand","music","other","payment-cards","pets","pharmacy","restaurants","retail","streaming","top-products","travel","utility-bills","voip"],"refills":["refill","data","pin","bundles","dth"],"bills":["all-bills","auto-loans","banking","bill","catalog-sales","cemeteries-funerals","club-membership","commission-businesses","credit-card","education","financial-services","healthcare","hoa-rent","installment-payments","insurance","internet-cable-tv","mortgages-home-equity","mortgages-property-management","phone","press","sanitation","security-monitoring","taxes","water-electricity-gas"],"esims":["esim"],"crypto-utils":["bitcoin"]},"totalCount":0,"storefront":[],"services":[]}`
+<br> `{"status":"not_found","message":"Operator not found"}`
 ***
-🔎**Useful Data**: `_id` - internal name of product, `_priceRange` - the price range of the product, `_ratingValue` - rating from 0 to 5, `iconPreview` - product icon preview, `totalCount` - number of products found for the query
+🔎**Useful Data**: `popularity` - the product popularity, `reviews` - all of the product's reviews with links to testfreaks.com, `packages` - all of the possible denominations for the product, `descriptions`/`subtitles`/`instructions` - text's for describing the product in many languages, `relatedX` - related products to the product
 <br><br><br>
 
