@@ -14,7 +14,7 @@ Example Responses:
 <br>`{"BTC":{"USD":84957.81072353841,"EUR":74800,"BTC":1},"SAT":{"USD":0.0008495781072353841,"EUR":0.000748,"BTC":1.0060284254296445e-8},"LTC":{"USD":78.58597491927303,"EUR":69.19,"BTC":0.000925},"DOGE":{"USD":0.16651730901813527,"EUR":0.146608,"BTC":0.00000196},"ETH":{"USD":1664.3235120741174,"EUR":1465.3319999999999,"BTC":0.01959},"DASH":{"USD":21.16608283899525,"EUR":18.635402476516465,"BTC":0.00024913639674487253},"USDT":{"USD":1.0006821059098823,"EUR":0.8810375512809792,"BTC":0.000011778576888783144},"USDC":{"USD":1.0006821059098823,"EUR":0.8810375512809792,"BTC":0.000011778576888783144},"USD":{"USD":1,"EUR":0.880437,"BTC":0.000011770548128342246},"EUR":{"USD":1.1357996086034547,"EUR":1,"BTC":0.00001336898395721925},"GBP":{"USD":1.3082001912588679,"EUR":1.151787851791384,"BTC":0.000015398233312719036},"CAD":{"USD":0.7213185703465936,"EUR":0.6350755581202439,"BTC":0.000008490314948131602},"INR":{"USD":0.011631538451249023,"EUR":0.010240836819402336,"BTC":1.3690958314709005e-7},"AUD":{"USD":0.6284999591475027,"EUR":0.5533546185319498,"BTC":0.000007397789017806815},"BNB":{"USD":599.7409740844604,"EUR":528.0341440000001,"BTC":0.007059280000000001},"SOL":{"USD":130.25561624511462,"EUR":114.681864,"BTC":0.00153318},"BRL":{"USD":0.17044776628202288,"EUR":0.15006852000204537,"BTC":0.000002006263636390981}}`
 <br><br><br>
 
-## **💱 <u>(GET)</u> Search API <sup>1.3</sup>** 
+## **🔍 <u>(GET)</u> Search API <sup>1.3</sup>** 
 > This API endpoint allows you to search through Bitrefill's products using search query.
 
 Request Url: `https://www.bitrefill.com/api/omni?q={query}&country={country}&hl=en&s=1&s_oos_last=1&limit={limit}&skip=0&src=browse&rec=1&prefcc=1&do_recommend=1`
@@ -31,7 +31,7 @@ Example Responses:
 🔎**Useful Data**: `_id` - internal name of product, `_priceRange` - the price range of the product, `_ratingValue` - rating from 0 to 5, `iconPreview` - product icon preview, `totalCount` - number of products found for the query, `name` -  product name
 <br><br><br>
 
-## **💱 <u>(GET)</u> Product API <sup>1.4</sup>** 
+## **📦 <u>(GET)</u> Product API <sup>1.4</sup>** 
 > This API endpoint allows you to fetch detailed information about product using it's _id/slug
 
 Request Url: `https://www.bitrefill.com/api/product/{product id}`
@@ -48,7 +48,7 @@ Example Responses:
 🔎**Useful Data**: `popularity` - the product popularity, `reviews` - all of the product's reviews with links to testfreaks.com, `packages` - all of the possible denominations for the product, `descriptions`/`subtitles`/`instructions` - text's for describing the product in many languages, `relatedX` - related products to the product
 <br><br><br>
 
-## **💱 <u>(POST)</u> Add to Cart API <sup>1.5</sup>** 
+## **🛒 <u>(POST)</u> Add to Cart API <sup>1.5</sup>** 
 > This API endpoint allows you to add product/s into the cart.
 
 Request Url: `https://www.bitrefill.com/api/accounts/cart?currency={currency}&localFiatCurrency={currency}`
