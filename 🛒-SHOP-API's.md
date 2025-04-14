@@ -253,3 +253,155 @@ Example Responses:
 
 ***
 🔎**Useful Data**: `address` - address to pay, `paymentMethod` - payment method (crypto, fiat), `altcoinPrice` - amount of the payment method.
+<br><br><br>
+## **🔍 <u>(GET)</u> View Order API <sup>1.7</sup>** 
+> This API endpoint allows you to view order's information by order ID.
+
+Request Url: `https://www.bitrefill.com/api/accounts/order/{order_id}`
+<br>Request Method: `GET`
+<br>Customizable Parameters: `{order_id}` - order ID, 
+
+Example Responses:
+<br>🟢 **200 Response**
+<br>`{
+    "id": "{order_id}",
+    "orderId": "{order_id}",
+    "email": "{invoice_mail}",
+    "number": "",
+    "paymentReceived": true,
+    "expired": false,
+    "sent": true,
+    "delivered": true,
+    "operatorSlug": "{product_slug}",
+    "value": "{value}",
+    "valuePackage": "900",
+    "operator": "flightgift-eu",
+    "operatorType": "travel",
+    "country": "eu",
+    "currency": "EUR",
+    "refunded": false,
+    "refundable": false,
+    "refundable_override": false,
+    "operatorResponse": "",
+    "price": 90000,
+    "merchant_price": 90000,
+    "satoshiPrice": 987277,
+    "usdPrice": 927.5,
+    "eurPrice": 900,
+    "partialPayment": false,
+    "btcPrice": "0.00387277",
+    "itemDesc": "Flightgift EUR 900 EUR",
+    "summary": "Flightgift EUR 900 EUR",
+    "willRetry": false,
+    "allowRetry": true,
+    "invoiceId": "{invoice_id}",
+    "invoiceTime": ,
+    "invoiceTimeLeft": 0,
+    "expirationTime": ,
+    "paymentMethod": "bitcoin",
+    "paidAmount": 30000,
+    "commission": 0,
+    "coinCurrency": "EUR",
+    "zeroConfStatus": "pending",
+    "status": "delivered",
+    "sealed": false,
+    "sealable": true,
+    "spentHistory": [],
+    "shipping_info": {},
+    "accessToken": "{access_token_for_order}",
+    "link": "https://www.bitrefill.com/order/{order_id}/access_token_for_order",
+    "pinInfo": {
+        "pin": "{gift_card_pin}",
+        "other": "",
+        "instructions": "Instructions in EN",
+        "expirationTime": ""
+    },
+    "linkInfo": null,
+    "operatorObject": {
+        "categories": [
+            "travel",
+            "flights"
+        ],
+        "countries": [
+            "XI"
+        ],
+        "recipientType": "none",
+        "languages": {
+            "en": true
+        },
+        "subtitles": {
+            "en": "Subtitles in EN"
+        },
+        "descriptions": {
+            "en": "Description in EN"
+        },
+        "instructions": {
+            "en": "Instructions in EN"
+        },
+        "logoVersion": 1681490067,
+        "iconVersion": 1720620667,
+        "packages": [
+            {
+                "display": null,
+                "value": "50",
+                "eurValue": 50,
+                "amount": null,
+                "eurPrice": 50,
+                "usdPrice": 56.77
+            },
+            {
+                "display": null,
+                "value": "100",
+                "eurValue": 100,
+                "amount": null,
+                "eurPrice": 100,
+                "usdPrice": 113.54
+            }
+        ],
+        "slug": "{slug}",
+        "name": "{product_name}",
+        "isPinBased": true,
+        "countryCode": "EU",
+        "type": "travel",
+        "logoImage": "{logo_image}",
+        "currency": "EUR",
+        "iconImage": "",
+        "terms": "Terms",
+        "range": {
+            "min": 25,
+            "max": 8815,
+            "step": 1,
+            "customerEurPriceRate": 1,
+            "customerUsdPriceRate": 1.132,
+            "eurValueRate": 1,
+            "purchaseFeeEur": null,
+            "purchaseFeeUsd": null
+        },
+        "enabled_by_admin": true,
+        "termsLink": "terms",
+        "logoNoMargin": true,
+        "logoBackground": "#1c213b",
+        "iconBackground": "#1B2246",
+        "redemptionMethods": [],
+        "iconForeground": "#ffffff",
+        "cloudinary": {
+            "logo": {
+                "bytes": 144000,
+                "phash": "498bf392c701fe2c",
+                "width": 627,
+                "format": "png",
+                "height": 450,
+                "version": 1681490067,
+                "createdAt": "2023-04-14T16:34:27Z"
+            }
+        },
+        "countryBlacklist": [
+            "US"
+        ]
+    }
+}`
+
+<br>🟡 **200 Response | Order not found**
+<br> `{"message":"Order not found","status":"not_found"}`
+***
+🔎**Useful Data**: `pin` - product PIN (for redemption purposes), `operatorSlug` - product slug, `itemDesc` - product description, `paymentMethod` - payment method used, `expirationTime` - giftcard expiration time  
