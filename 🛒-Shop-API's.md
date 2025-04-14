@@ -254,7 +254,7 @@ Example Responses:
 ***
 🔎**Useful Data**: `address` - address to pay, `paymentMethod` - payment method (crypto, fiat), `altcoinPrice` - amount of the payment method.
 <br><br><br>
-## **🔍 <u>(GET)</u> View Order API <sup>1.7</sup>** 
+## **💳 <u>(GET)</u> View Order API <sup>1.7</sup>** 
 > This API endpoint allows you to view order's information by order ID.
 
 Request Url: `https://www.bitrefill.com/api/accounts/order/{order_id}`
